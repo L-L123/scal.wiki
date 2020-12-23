@@ -36,7 +36,7 @@
  ![](https://github.com/L-L123/image/blob/main/%E8%AE%A1%E7%AE%97%E5%99%A8%E6%B5%81%E7%A8%8B.png)
  
 ## 3.事件监听的方法有哪些？
-    
+    ![](https://github.com/L-L123/image/blob/main/%E8%AE%A1%E7%AE%97%E5%99%A8%E6%B5%81%E7%A8%8B.png)
     事件监听实现的方法有四种：
 
     (1)自身类实现ActionListener接口，作为事件监听器 ：监听处理部分
